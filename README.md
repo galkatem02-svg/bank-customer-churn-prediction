@@ -30,6 +30,29 @@ The project investigates customer characteristics associated with churn and deve
 
 Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · XGBoost · SHAP · Statsmodels
 
+## Visualizations
+
+### 1. Customer Churn Distribution
+
+![Customer Churn Distribution](visuals/churn_distribution.png)
+
+### 2. Model Performance Comparison
+
+![Model Performance Comparison](visuals/model_comaprison.png)
+
+### 3. SHAP Feature Importance
+
+![SHAP Summary Plot](visuals/shap_beeswarm.png)
+
+### 4. Customer Risk Segmentation
+
+![Customer Risk Segmentation](visuals/risk_segmentation.png)
+
+### 5. Model Calibration
+
+![Model Calibration Curve](visuals/calibration_curve.png)
+
+
 ## Project Structure
 
 ```text
